@@ -13,7 +13,7 @@
   <a href="https://omikhan.com/blog"><img src="https://img.shields.io/badge/Blog-24292F?style=flat-square&logo=rss&logoColor=white" alt="Blog" /></a>
 </p>
 
-I'm a software engineer with a B.Sc. in CSE from North South University, currently looking for full-time roles (open to remote and relocation). It started in class seven with a Discord bot for my own server and grew into websites, mobile apps and systems. Most recently I completed a platform engineering internship at [Automata One](https://one.bd/), where I merged 296 changes (290 in production) across a multi-tenant cloud PBX, CRM, billing and AI call-auditing product.
+I'm a software engineer with a B.Sc. in CSE from North South University, currently looking for full-time roles (open to remote and relocation). It started in class seven with a Discord bot for my own server and grew into websites, mobile apps and systems. Most recently I completed a platform engineering internship at [Automata One](https://one.bd/), working on a multi-tenant cloud PBX, CRM, billing and AI call-auditing product.
 
 I like owning the whole stack, from the database schema to the last pixel, and I care about the parts people don't see: security, privacy, tests and accessibility.
 
