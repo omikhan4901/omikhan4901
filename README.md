@@ -2,12 +2,12 @@
 
 <p align="center">
   <a href="https://omikhan.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=F04E0F&center=true&vCenter=true&width=720&lines=Software+engineer+in+Dhaka%2C+Bangladesh;Open+to+remote+%26+relocation;Full-stack+products%2C+real-time+systems;B.Sc.+CSE+%40+North+South+University" alt="Software engineer in Dhaka, Bangladesh" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=1D4ED8&center=true&vCenter=true&width=720&lines=Software+engineer+in+Dhaka%2C+Bangladesh;Open+to+remote+%26+relocation;Full-stack+products%2C+real-time+systems;B.Sc.+CSE+%40+North+South+University" alt="Software engineer in Dhaka, Bangladesh" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://omikhan.com"><img src="https://img.shields.io/badge/omikhan.com-F04E0F?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://omikhan.com"><img src="https://img.shields.io/badge/omikhan.com-1D4ED8?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/omikhan4901/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:omi@omikhan.com"><img src="https://img.shields.io/badge/omi@omikhan.com-24292F?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
   <a href="https://omikhan.com/blog"><img src="https://img.shields.io/badge/Blog-24292F?style=flat-square&logo=rss&logoColor=white" alt="Blog" /></a>
@@ -26,7 +26,7 @@ I like owning the whole stack, from the database schema to the last pixel, and I
 <td width="50%" valign="top">
 
 ### [ResumeX](https://github.com/omikhan4901/cse299)
-<img src="https://img.shields.io/badge/beta-resumex.cc-F04E0F?style=flat-square" alt="Beta at resumex.cc" />
+<img src="https://img.shields.io/badge/beta-resumex.cc-1D4ED8?style=flat-square" alt="Beta at resumex.cc" />
 
 A résumé builder where the preview **is** the real PDF, with an honest ATS check and a whole job search built around it.
 
@@ -138,7 +138,7 @@ Select hard text in any Windows app, press a shortcut, and read it in plain word
 
 | Project | What it is |
 | :-- | :-- |
-| [**Bangla ASR**](https://github.com/omikhan4901/asr) | N-best rescoring for Bangla speech recognition on a frozen Whisper model. MBR rescoring took WER from 34.85% to 32.29%, and it ships as a [video-to-SRT tool](https://asr-phi.vercel.app). |
+| [**Bangla Speech-to-Text**](https://github.com/omikhan4901/asr) | Training and evaluation pipeline for Bangla ASR (93 h forced-alignment segmentation, Whisper-medium fine-tuned on ~300 h), cutting average WER from 18.5% to 11.8%. |
 | [**CampusRide**](https://github.com/omikhan4901/campusride) | University-only ride-sharing with Socket.io, push notifications and OCR student-ID checks. |
 | [**xv6 MLFQ Scheduler**](https://github.com/omikhan4901/cse323-xv6) | A 3-level feedback queue scheduler inside the MIT xv6-riscv kernel, with aging and a global priority boost. |
 | [**YouTube View Predictor**](https://github.com/omikhan4901/CSE445_Youtube_View_Prediction_Model) | An XGBoost ensemble, validated with 5-fold cross-validation. |
@@ -162,7 +162,7 @@ Select hard text in any Windows app, press a shortcut, and read it in plain word
 
 <br />
 
-<img src="https://ghchart.rshah.org/F04E0F/omikhan4901" alt="Omi's GitHub contributions" width="100%" />
+<img src="https://ghchart.rshah.org/1D4ED8/omikhan4901" alt="Omi's GitHub contributions" width="100%" />
 
 <p align="center">
   <sub>Case studies and writing at <a href="https://omikhan.com"><b>omikhan.com</b></a> · Full-time roles (remote or relocation) or a good engineering conversation: <a href="mailto:omi@omikhan.com">omi@omikhan.com</a></sub>
