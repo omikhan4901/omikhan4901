@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://omikhan.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=F04E0F&center=true&vCenter=true&width=720&lines=Software+engineer+in+Dhaka%2C+Bangladesh;Intern+SWE+%40+Automata+One;Full-stack+products%2C+real-time+systems;Finishing+CSE+at+North+South+University" alt="Software engineer in Dhaka, Bangladesh" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=F04E0F&center=true&vCenter=true&width=720&lines=Software+engineer+in+Dhaka%2C+Bangladesh;Open+to+remote+%26+relocation;Full-stack+products%2C+real-time+systems;B.Sc.+CSE+%40+North+South+University" alt="Software engineer in Dhaka, Bangladesh" />
   </a>
 </p>
 
@@ -13,7 +13,7 @@
   <a href="https://omikhan.com/blog"><img src="https://img.shields.io/badge/Blog-24292F?style=flat-square&logo=rss&logoColor=white" alt="Blog" /></a>
 </p>
 
-I'm a software engineer finishing a CSE degree at North South University. It started in class seven with a Discord bot for my own server and grew into websites, mobile apps and systems. Right now I'm an intern on the platform team at [Automata One](https://one.bd/), doing full-stack work on a real-time communications product.
+I'm a software engineer with a B.Sc. in CSE from North South University, currently looking for full-time roles (open to remote and relocation). It started in class seven with a Discord bot for my own server and grew into websites, mobile apps and systems. Most recently I completed a platform engineering internship at [Automata One](https://one.bd/), where I merged 296 changes (290 in production) across a multi-tenant cloud PBX, CRM, billing and AI call-auditing product.
 
 I like owning the whole stack, from the database schema to the last pixel, and I care about the parts people don't see: security, privacy, tests and accessibility.
 
@@ -156,13 +156,15 @@ Select hard text in any Windows app, press a shortcut, and read it in plain word
 
 | Role | Where | When |
 | :-- | :-- | :-- |
-| **Intern Software Engineer**, platform team | [Automata One](https://one.bd/) | Sep 2026 – present |
-| **B.Sc. in Computer Science & Engineering** | North South University | 2022 – end of 2026 |
+| **Software Engineering Intern**, platform team | [Automata One](https://one.bd/) | Sep – Dec 2026 |
+| **Software Developer** (Remote) | Growth Inc. | Mar 2024 – Jun 2025 |
+| **B.Sc. in Computer Science & Engineering** | North South University | May 2022 – Dec 2026 |
 
 <br />
 
 <img src="https://ghchart.rshah.org/F04E0F/omikhan4901" alt="Omi's GitHub contributions" width="100%" />
 
 <p align="center">
-  <sub>Case studies and writing at <a href="https://omikhan.com"><b>omikhan.com</b></a> · Internships, full-time roles or a good engineering conversation: <a href="mailto:omi@omikhan.com">omi@omikhan.com</a></sub>
+  <sub>Case studies and writing at <a href="https://omikhan.com"><b>omikhan.com</b></a> · Full-time roles (remote or relocation) or a good engineering conversation: <a href="mailto:omi@omikhan.com">omi@omikhan.com</a></sub>
 </p>
+
